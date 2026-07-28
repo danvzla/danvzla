@@ -180,12 +180,10 @@ An interactive partner lifecycle workflow that assesses partner readiness, recom
 
 ## 📈 Career Impact
 
-- Standardized **90+ service variants and SKUs into 20 repeatable offerings**, reducing scoping time and improving adoption.
-- Launched **25+ global networking and security service SKUs** and enabled hundreds of sellers and consultants.
-- Built and scaled global telco and CSP service portfolios across **5G, NFV, SD-WAN, OpenStack, and cloud platforms**.
-- Led automation programs for major carriers, including **AT&T, T-Mobile, and Verizon**.
-- Established and operationalized **six global NOCs**, supporting the rollout of more than **50,000 network sites**.
-- Speaker at **VMware Explore Las Vegas and Barcelona 2023**, including a Most Popular Session Award.
+- Standardized 90+ service variants into 20 repeatable offerings, reducing scoping time by 25% and increasing product adoption by 20%.
+- Launched 25+ global networking and security service SKUs and enabled more than 300 sellers and consultants.
+- Reduced time-to-value by 25% across Tier-1 carrier automation programs.
+- Established six global NOCs and introduced automation that reduced manual work by 40% while supporting more than 50,000 network sites.
 
 ---
 
