@@ -206,5 +206,6 @@ Applied AI · Enterprise Architecture · Automation · Security · Telco · Part
 ---
 
 <div align="center">
-  <sub>Dallas–Fort Worth, Texas · English & Spanish · Open to architecture, applied AI, partner strategy, and senior TPM opportunities</sub>
+  <sub>_Dallas–Fort Worth, Texas · English & Spanish · Open to Principal Architect, Enterprise Architect, Solutions Architect, AI Architect, Partner Solutions, and Senior TPM opportunities._</sub>
 </div>
+
