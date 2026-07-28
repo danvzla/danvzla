@@ -35,10 +35,6 @@ I have led global programs and architecture initiatives across **Broadcom, VMwar
 
 ## 🚀 Featured Projects
 
-<table>
-<tr>
-<td width="50%" valign="top">
-
 ### 🛰️ [RAG-Assisted AI NOC Operator](https://danvzla.github.io/ai-noc-operator-rag/)
 
 **Multi-Agent AIOps Workflow**
@@ -47,10 +43,9 @@ A RAG-assisted five-agent NOC operations workflow that transforms noisy network 
 
 **Focus:** `RAG` `Multi-Agent AI` `AIOps` `ITSM` `Governance`
 
-[![Open Project](https://img.shields.io/badge/Open-Live%20Project-155EEF?style=flat-square&logo=githubpages&logoColor=white)](https://danvzla.github.io/ai-noc-operator-rag/)
+[Live Project](https://danvzla.github.io/ai-noc-operator-rag/) · [Source Repository](https://github.com/danvzla/ai-noc-operator-rag)
 
-</td>
-<td width="50%" valign="top">
+---
 
 ### ⚙️ [AI-Governed Infrastructure Automation](https://danvzla.github.io/ai-governed-infrastructure-automation/)
 
@@ -60,14 +55,11 @@ A six-scenario portfolio spanning SD-WAN, multi-cloud networking, OpenStack, VCF
 
 **Focus:** `Automation` `CI/CD` `Governance` `Cloud` `Networking`
 
-[![Open Project](https://img.shields.io/badge/Open-Live%20Project-155EEF?style=flat-square&logo=githubpages&logoColor=white)](https://danvzla.github.io/ai-governed-infrastructure-automation/)
+[Live Project](https://danvzla.github.io/ai-governed-infrastructure-automation/) · [Source Repository](https://github.com/danvzla/ai-governed-infrastructure-automation)
 
-</td>
-</tr>
-<tr>
-<td width="50%" valign="top">
+---
 
-### 🏛️ [AI Architecture Advisor](https://danvzla.github.io/ai-architecture-advisor)
+### 🏛️ [AI Architecture Advisor](https://danvzla.github.io/ai-architecture-advisor/)
 
 **8-Agent Enterprise Architecture Workflow**
 
@@ -75,10 +67,9 @@ An eight-agent workflow that transforms enterprise discovery inputs into referen
 
 **Focus:** `Enterprise Architecture` `ADRs` `Roadmaps` `FinOps` `Agents`
 
-[![Open Project](https://img.shields.io/badge/Open-Live%20Project-155EEF?style=flat-square&logo=githubpages&logoColor=white)](https://danvzla.github.io/ai-architecture-advisor)
+[Live Project](https://danvzla.github.io/ai-architecture-advisor/) · [Source Repository](https://github.com/danvzla/ai-architecture-advisor)
 
-</td>
-<td width="50%" valign="top">
+---
 
 ### 🛡️ [AI Security Advisor](https://danvzla.github.io/ai-security-advisor/)
 
@@ -88,12 +79,9 @@ An LLM-assisted advisory platform that evaluates cloud and network security post
 
 **Focus:** `Security Architecture` `Zero Trust` `Risk` `LLM` `Governance`
 
-[![Open Project](https://img.shields.io/badge/Open-Live%20Project-155EEF?style=flat-square&logo=githubpages&logoColor=white)](https://danvzla.github.io/ai-security-advisor/)
+[Live Project](https://danvzla.github.io/ai-security-advisor/) · [Source Repository](https://github.com/danvzla/ai-security-advisor)
 
-</td>
-</tr>
-<tr>
-<td width="50%" valign="top">
+---
 
 ### 📄 [AI SOW Orchestrator](https://danvzla.github.io/ai-sow-orchestrator/)
 
@@ -103,10 +91,9 @@ A multi-agent workflow that converts customer discovery notes into validated, cl
 
 **Focus:** `SOW Automation` `Scope Validation` `Agents` `Pre-Sales` `Delivery`
 
-[![Open Project](https://img.shields.io/badge/Open-Live%20Project-155EEF?style=flat-square&logo=githubpages&logoColor=white)](https://danvzla.github.io/ai-sow-orchestrator/)
+[Live Project](https://danvzla.github.io/ai-sow-orchestrator/) · [Source Repository](https://github.com/danvzla/ai-sow-orchestrator)
 
-</td>
-<td width="50%" valign="top">
+---
 
 ### ☁️ [Private Cloud Modernization](https://danvzla.github.io/private-cloud-modernization-tpm/)
 
@@ -116,14 +103,11 @@ An interactive TPM portfolio covering integrated planning, Jira execution, execu
 
 **Focus:** `TPM` `Jira` `RAID` `RACI` `Executive Governance`
 
-[![Open Project](https://img.shields.io/badge/Open-Live%20Project-155EEF?style=flat-square&logo=githubpages&logoColor=white)](https://danvzla.github.io/private-cloud-modernization-tpm/)
+[Live Project](https://danvzla.github.io/private-cloud-modernization-tpm/) · [Source Repository](https://github.com/danvzla/private-cloud-modernization-tpm)
 
-</td>
-</tr>
-<tr>
-<td colspan="2" valign="top">
+---
 
-### 🤝 [Partner Lifecycle Studio](https://danvzla.github.io/enterprise-partner-lifecycle-studio)
+### 🤝 [Partner Lifecycle Studio](https://danvzla.github.io/enterprise-partner-lifecycle-studio/)
 
 **Partner Strategy, Readiness & Execution**
 
@@ -131,11 +115,7 @@ An interactive partner lifecycle workflow that assesses partner readiness, recom
 
 **Focus:** `Partner Strategy` `Readiness` `Enablement` `KPI` `Business Case`
 
-[![Open Project](https://img.shields.io/badge/Open-Live%20Project-155EEF?style=flat-square&logo=githubpages&logoColor=white)](https://danvzla.github.io/enterprise-partner-lifecycle-studio)
-
-</td>
-</tr>
-</table>
+[Live Project](https://danvzla.github.io/enterprise-partner-lifecycle-studio/) · [Source Repository](https://github.com/danvzla/enterprise-partner-lifecycle-studio)
 
 ---
 
@@ -180,10 +160,12 @@ An interactive partner lifecycle workflow that assesses partner readiness, recom
 
 ## 📈 Career Impact
 
-- Standardized 90+ service variants into 20 repeatable offerings, reducing scoping time by 25% and increasing product adoption by 20%.
-- Launched 25+ global networking and security service SKUs and enabled more than 300 sellers and consultants.
-- Reduced time-to-value by 25% across Tier-1 carrier automation programs.
-- Established six global NOCs and introduced automation that reduced manual work by 40% while supporting more than 50,000 network sites.
+- Standardized **90+ service variants and SKUs into 20 repeatable offerings**, reducing scoping time and improving adoption.
+- Launched **25+ global networking and security service SKUs** and enabled hundreds of sellers and consultants.
+- Built and scaled global telco and CSP service portfolios across **5G, NFV, SD-WAN, OpenStack, and cloud platforms**.
+- Led automation programs for major carriers, including **AT&T, T-Mobile, and Verizon**.
+- Established and operationalized **six global NOCs**, supporting the rollout of more than **50,000 network sites**.
+- Speaker at **VMware Explore Las Vegas and Barcelona 2023**, including a Most Popular Session Award.
 
 ---
 
@@ -206,6 +188,5 @@ Applied AI · Enterprise Architecture · Automation · Security · Telco · Part
 ---
 
 <div align="center">
-  <sub>_Dallas–Fort Worth, Texas · English & Spanish · Open to Principal Architect, Enterprise Architect, Solutions Architect, AI Architect, Partner Solutions, and Senior TPM opportunities._</sub>
+  <sub>Dallas–Fort Worth, Texas · English & Spanish · Open to Principal Architect, Enterprise Architect, Solutions Architect, AI Architect, Partner Solutions, and Senior TPM opportunities.</sub>
 </div>
-
