@@ -1,0 +1,46 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1400" height="420" viewBox="0 0 1400 420" role="img" aria-labelledby="title desc">
+  <title id="title">Daniel Mazzini GitHub Profile Banner</title>
+  <desc id="desc">Principal Solutions Architect and Senior TPM focused on applied AI, enterprise architecture, automation, telco and partner strategy.</desc>
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#071426"/>
+      <stop offset="48%" stop-color="#0f2745"/>
+      <stop offset="100%" stop-color="#12395c"/>
+    </linearGradient>
+    <linearGradient id="accent" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#2f81f7"/>
+      <stop offset="100%" stop-color="#2dd4bf"/>
+    </linearGradient>
+    <filter id="glow" x="-50%" y="-50%" width="200%" height="200%">
+      <feGaussianBlur stdDeviation="12" result="blur"/>
+      <feMerge><feMergeNode in="blur"/><feMergeNode in="SourceGraphic"/></feMerge>
+    </filter>
+  </defs>
+  <rect width="1400" height="420" rx="28" fill="url(#bg)"/>
+  <circle cx="1160" cy="70" r="210" fill="#2f81f7" opacity="0.11"/>
+  <circle cx="1260" cy="330" r="250" fill="#2dd4bf" opacity="0.10"/>
+  <path d="M835 95 C960 15 1120 40 1280 115" fill="none" stroke="#2f81f7" stroke-opacity="0.26" stroke-width="3"/>
+  <path d="M815 300 C980 210 1140 230 1320 330" fill="none" stroke="#2dd4bf" stroke-opacity="0.24" stroke-width="3"/>
+
+  <g opacity="0.9">
+    <circle cx="1000" cy="125" r="9" fill="#2f81f7" filter="url(#glow)"/>
+    <circle cx="1110" cy="92" r="7" fill="#2dd4bf"/>
+    <circle cx="1210" cy="155" r="8" fill="#2f81f7"/>
+    <circle cx="1090" cy="250" r="9" fill="#2dd4bf" filter="url(#glow)"/>
+    <circle cx="1245" cy="285" r="7" fill="#2f81f7"/>
+    <line x1="1000" y1="125" x2="1110" y2="92" stroke="#93c5fd" stroke-opacity="0.45" stroke-width="2"/>
+    <line x1="1110" y1="92" x2="1210" y2="155" stroke="#99f6e4" stroke-opacity="0.42" stroke-width="2"/>
+    <line x1="1000" y1="125" x2="1090" y2="250" stroke="#93c5fd" stroke-opacity="0.38" stroke-width="2"/>
+    <line x1="1090" y1="250" x2="1245" y2="285" stroke="#99f6e4" stroke-opacity="0.42" stroke-width="2"/>
+    <line x1="1210" y1="155" x2="1245" y2="285" stroke="#93c5fd" stroke-opacity="0.34" stroke-width="2"/>
+  </g>
+
+  <rect x="72" y="65" width="74" height="74" rx="20" fill="url(#accent)"/>
+  <text x="109" y="113" text-anchor="middle" font-family="Inter,Segoe UI,Arial,sans-serif" font-size="30" font-weight="800" fill="#ffffff">DM</text>
+
+  <text x="72" y="190" font-family="Inter,Segoe UI,Arial,sans-serif" font-size="54" font-weight="800" fill="#ffffff">Daniel Mazzini</text>
+  <text x="72" y="242" font-family="Inter,Segoe UI,Arial,sans-serif" font-size="28" font-weight="650" fill="#93c5fd">Principal Solutions Architect &amp; Senior TPM</text>
+  <rect x="72" y="274" width="735" height="4" rx="2" fill="url(#accent)"/>
+  <text x="72" y="324" font-family="Inter,Segoe UI,Arial,sans-serif" font-size="23" font-weight="500" fill="#dbeafe">Applied AI · Enterprise Architecture · Automation · Telco · Partner Strategy</text>
+  <text x="72" y="365" font-family="Inter,Segoe UI,Arial,sans-serif" font-size="20" font-weight="500" fill="#99f6e4">Building governed, executable solutions for complex enterprise transformation.</text>
+</svg>
