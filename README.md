@@ -21,7 +21,7 @@ My work connects enterprise strategy with customer-ready execution: reference ar
 
 I have led global programs and architecture initiatives across **Broadcom, VMware, Dell EMC, Juniper Networks, and Nokia/Ericsson**.
 
-> **Applied AI, architecture, automation, partner strategy, and TPM projects:** [www.soltelco.com](https://www.soltelco.com)
+> **Applied AI solutions and practitioner showcases across architecture, automation, partner strategy, and TPM:** [www.soltelco.com](https://www.soltelco.com)
 
 ### 🎯 Current Focus
 
@@ -35,6 +35,10 @@ I have led global programs and architecture initiatives across **Broadcom, VMwar
 
 ## 🚀 Featured Projects
 
+<table>
+<tr>
+<td width="50%" valign="top">
+
 ### 🛰️ [RAG-Assisted AI NOC Operator](https://danvzla.github.io/ai-noc-operator-rag/)
 
 **Multi-Agent AIOps Workflow**
@@ -43,9 +47,10 @@ A RAG-assisted five-agent NOC operations workflow that transforms noisy network 
 
 **Focus:** `RAG` `Multi-Agent AI` `AIOps` `ITSM` `Governance`
 
-[Live Project](https://danvzla.github.io/ai-noc-operator-rag/) · [Source Repository](https://github.com/danvzla/ai-noc-operator-rag)
+[![Open Project](https://img.shields.io/badge/Open-Live%20Project-155EEF?style=flat-square&logo=githubpages&logoColor=white)](https://danvzla.github.io/ai-noc-operator-rag/)
 
----
+</td>
+<td width="50%" valign="top">
 
 ### ⚙️ [AI-Governed Infrastructure Automation](https://danvzla.github.io/ai-governed-infrastructure-automation/)
 
@@ -55,11 +60,14 @@ A six-scenario portfolio spanning SD-WAN, multi-cloud networking, OpenStack, VCF
 
 **Focus:** `Automation` `CI/CD` `Governance` `Cloud` `Networking`
 
-[Live Project](https://danvzla.github.io/ai-governed-infrastructure-automation/) · [Source Repository](https://github.com/danvzla/ai-governed-infrastructure-automation)
+[![Open Project](https://img.shields.io/badge/Open-Live%20Project-155EEF?style=flat-square&logo=githubpages&logoColor=white)](https://danvzla.github.io/ai-governed-infrastructure-automation/)
 
----
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
 
-### 🏛️ [AI Architecture Advisor](https://danvzla.github.io/ai-architecture-advisor/)
+### 🏛️ [AI Architecture Advisor](https://danvzla.github.io/ai-architecture-advisor)
 
 **8-Agent Enterprise Architecture Workflow**
 
@@ -67,9 +75,10 @@ An eight-agent workflow that transforms enterprise discovery inputs into referen
 
 **Focus:** `Enterprise Architecture` `ADRs` `Roadmaps` `FinOps` `Agents`
 
-[Live Project](https://danvzla.github.io/ai-architecture-advisor/) · [Source Repository](https://github.com/danvzla/ai-architecture-advisor)
+[![Open Project](https://img.shields.io/badge/Open-Live%20Project-155EEF?style=flat-square&logo=githubpages&logoColor=white)](https://danvzla.github.io/ai-architecture-advisor)
 
----
+</td>
+<td width="50%" valign="top">
 
 ### 🛡️ [AI Security Advisor](https://danvzla.github.io/ai-security-advisor/)
 
@@ -79,9 +88,12 @@ An LLM-assisted advisory platform that evaluates cloud and network security post
 
 **Focus:** `Security Architecture` `Zero Trust` `Risk` `LLM` `Governance`
 
-[Live Project](https://danvzla.github.io/ai-security-advisor/) · [Source Repository](https://github.com/danvzla/ai-security-advisor)
+[![Open Project](https://img.shields.io/badge/Open-Live%20Project-155EEF?style=flat-square&logo=githubpages&logoColor=white)](https://danvzla.github.io/ai-security-advisor/)
 
----
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
 
 ### 📄 [AI SOW Orchestrator](https://danvzla.github.io/ai-sow-orchestrator/)
 
@@ -91,9 +103,10 @@ A multi-agent workflow that converts customer discovery notes into validated, cl
 
 **Focus:** `SOW Automation` `Scope Validation` `Agents` `Pre-Sales` `Delivery`
 
-[Live Project](https://danvzla.github.io/ai-sow-orchestrator/) · [Source Repository](https://github.com/danvzla/ai-sow-orchestrator)
+[![Open Project](https://img.shields.io/badge/Open-Live%20Project-155EEF?style=flat-square&logo=githubpages&logoColor=white)](https://danvzla.github.io/ai-sow-orchestrator/)
 
----
+</td>
+<td width="50%" valign="top">
 
 ### ☁️ [Private Cloud Modernization](https://danvzla.github.io/private-cloud-modernization-tpm/)
 
@@ -103,11 +116,23 @@ An interactive TPM portfolio covering integrated planning, Jira execution, execu
 
 **Focus:** `TPM` `Jira` `RAID` `RACI` `Executive Governance`
 
-[Live Project](https://danvzla.github.io/private-cloud-modernization-tpm/) · [Source Repository](https://github.com/danvzla/private-cloud-modernization-tpm)
+[![Open Project](https://img.shields.io/badge/Open-Live%20Project-155EEF?style=flat-square&logo=githubpages&logoColor=white)](https://danvzla.github.io/private-cloud-modernization-tpm/)
 
----
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
 
-### 🤝 [Partner Lifecycle Studio](https://danvzla.github.io/enterprise-partner-lifecycle-studio/)
+### 🧭 [Enterprise AI Architecture-to-Production](https://danvzla.github.io/ai-architecture-to-production/)
+
+Interactive practitioner showcase demonstrating how I lead enterprise AI initiatives across a 6-phase, 22-step lifecycle, from discovery and assessment through architecture, pilot validation, production delivery, controlled go-live, operations, and recertification, with decision gates, customer-ready templates, and 15 worked enterprise scenarios.
+
+[![Open Project](https://img.shields.io/badge/Open-Live%20Showcase-155EEF?style=flat-square&logo=githubpages&logoColor=white)](https://danvzla.github.io/ai-architecture-to-production/)
+
+</td>
+<td width="50%" valign="top">
+
+### 🤝 [Partner Lifecycle Studio](https://danvzla.github.io/enterprise-partner-lifecycle-studio)
 
 **Partner Strategy, Readiness & Execution**
 
@@ -115,7 +140,11 @@ An interactive partner lifecycle workflow that assesses partner readiness, recom
 
 **Focus:** `Partner Strategy` `Readiness` `Enablement` `KPI` `Business Case`
 
-[Live Project](https://danvzla.github.io/enterprise-partner-lifecycle-studio/) · [Source Repository](https://github.com/danvzla/enterprise-partner-lifecycle-studio)
+[![Open Project](https://img.shields.io/badge/Open-Live%20Project-155EEF?style=flat-square&logo=githubpages&logoColor=white)](https://danvzla.github.io/enterprise-partner-lifecycle-studio)
+
+</td>
+</tr>
+</table>
 
 ---
 
@@ -188,5 +217,5 @@ Applied AI · Enterprise Architecture · Automation · Security · Telco · Part
 ---
 
 <div align="center">
-  <sub>Dallas–Fort Worth, Texas · English & Spanish · Open to Principal Architect, Enterprise Architect, Solutions Architect, AI Architect, Partner Solutions, and Senior TPM opportunities.</sub>
+  <sub>Dallas–Fort Worth, Texas · English & Spanish · Open to architecture, applied AI, partner strategy, and senior TPM opportunities</sub>
 </div>
