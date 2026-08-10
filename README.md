@@ -127,6 +127,8 @@ An interactive TPM portfolio covering integrated planning, Jira execution, execu
 
 Interactive practitioner showcase demonstrating how I lead enterprise AI initiatives across a 6-phase, 22-step lifecycle, from discovery and assessment through architecture, pilot validation, production delivery, controlled go-live, operations, and recertification, with decision gates, customer-ready templates, and 15 worked enterprise scenarios.
 
+**Focus:** `Enterprise AI` `AI Architecture` `Governance` `Pilot Validation` `Production Delivery` `Lifecycle Management`
+
 [![Open Project](https://img.shields.io/badge/Open-Live%20Showcase-155EEF?style=flat-square&logo=githubpages&logoColor=white)](https://danvzla.github.io/ai-architecture-to-production/)
 
 </td>
