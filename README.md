@@ -33,6 +33,33 @@ I have led global programs and architecture initiatives across **Broadcom, VMwar
 
 ---
 
+## ⭐ Production-Grade Reference Implementation
+
+### 🛰️ [NOC Operator Service](https://github.com/danvzla/noc-operator-service): deployed on Azure
+
+**From prototype to production:** the AI NOC Operator rebuilt as a real backend service, with an agent, durable state, measured retrieval, CI quality gates, tracing, and cloud deployment.
+
+<a href="https://github.com/danvzla/noc-operator-service"><img src="./assets/noc-operator-service-architecture.jpg" alt="NOC Operator Service architecture: FastAPI and LangGraph agent on Azure Container Apps, PostgreSQL with pgvector, Claude, OpenAI embeddings, Langfuse, GitHub Actions eval gate" width="100%" /></a>
+
+| What it does | How it is built |
+|---|---|
+| Triages network alarms, retrieves the right runbook sections, proposes one allowlisted action **with citations** | **LangGraph** agent on **FastAPI**, **Claude Haiku** for reasoning, **OpenAI** embeddings |
+| A rule-based **policy gate** (code, not the model) executes, rejects, or **pauses for human approval** | Durable pause/resume with **PostgresSaver** checkpoints; approver recorded from the token |
+| Hybrid search over runbooks: Recall@5 **1.00**, Hit@1 **0.97** on a 35-question golden set | **PostgreSQL 16 + pgvector** (HNSW) + full-text, fused with **RRF** |
+| Every push re-runs the golden set and **blocks the release** if quality drops | **GitHub Actions** eval gate (Recall@5 ≥ 0.95) |
+| Every run traced; **≈ 4 s and ≈ $0.002 per incident** | **Langfuse** traces + per-step latency, tokens and cost |
+| Live HTTPS API with token auth and platform-managed secrets | **Docker** · **Azure Container Apps** · **Azure Database for PostgreSQL** · **Azure Container Registry** |
+
+**Focus:** `Agentic AI` `LangGraph` `RAG` `pgvector` `Evals in CI` `Observability` `Human-in-the-Loop` `Azure`
+
+[![View Code](https://img.shields.io/badge/View-Code%20%26%20Architecture-181717?style=flat-square&logo=github&logoColor=white)](https://github.com/danvzla/noc-operator-service)
+[![Video](https://img.shields.io/badge/Watch-Explainer%20%26%20Live%20Demo-155EEF?style=flat-square&logo=github&logoColor=white)](https://github.com/danvzla/noc-operator-service#1--how-it-works-video-walkthrough-2-min)
+[![Portfolio](https://img.shields.io/badge/See-Portfolio%20Card-0F766E?style=flat-square&logo=googlechrome&logoColor=white)](https://www.soltelco.com/portfolio.html#noc-operator-service)
+
+<sub>Synthetic runbooks and alarms; remediation actions are simulated. The control flow, policy gate, approvals, evals and deployment are real.</sub>
+
+---
+
 ## 🚀 Featured Projects
 
 <table>
@@ -44,6 +71,8 @@ I have led global programs and architecture initiatives across **Broadcom, VMwar
 **Multi-Agent AIOps Workflow**
 
 A RAG-assisted five-agent NOC operations workflow that transforms noisy network alarms into correlated incidents, governed remediation decisions, ITSM tickets, outcome tracking, post-incident learning, and shift-turnover handoff.
+
+**Production version:** [NOC Operator Service](https://github.com/danvzla/noc-operator-service), deployed on Azure.
 
 **Focus:** `RAG` `Multi-Agent AI` `AIOps` `ITSM` `Governance`
 
@@ -178,12 +207,18 @@ An interactive partner lifecycle workflow that assesses partner readiness, recom
 ![VMware](https://img.shields.io/badge/VMware-607078?style=for-the-badge&logo=vmware&logoColor=white)
 ![Jira](https://img.shields.io/badge/Jira-0052CC?style=for-the-badge&logo=jira&logoColor=white)
 ![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
+![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=for-the-badge&logo=fastapi&logoColor=white)
+![LangGraph](https://img.shields.io/badge/LangGraph-1C3C3C?style=for-the-badge&logo=langchain&logoColor=white)
+![PostgreSQL](https://img.shields.io/badge/PostgreSQL%20%2B%20pgvector-4169E1?style=for-the-badge&logo=postgresql&logoColor=white)
+![Azure](https://img.shields.io/badge/Microsoft%20Azure-0078D4?style=for-the-badge&logo=microsoftazure&logoColor=white)
+![Anthropic](https://img.shields.io/badge/Claude-191919?style=for-the-badge&logo=anthropic&logoColor=white)
+![Langfuse](https://img.shields.io/badge/Langfuse-0A0A0A?style=for-the-badge&logoColor=white)
 
 </div>
 
 <div align="center">
 
-`Enterprise Architecture` · `RAG` · `Multi-Agent Systems` · `AIOps` · `Zero Trust` · `SD-WAN` · `Private Cloud` · `CI/CD` · `ITSM` · `ADRs` · `SOW` · `RAID/RACI` · `Partner Enablement`
+`Enterprise Architecture` · `RAG` · `Multi-Agent Systems` · `LangGraph` · `Evals in CI` · `LLM Observability` · `AIOps` · `Zero Trust` · `SD-WAN` · `Private Cloud` · `CI/CD` · `ITSM` · `ADRs` · `SOW` · `RAID/RACI` · `Partner Enablement`
 
 </div>
 
